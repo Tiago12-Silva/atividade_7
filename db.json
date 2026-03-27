@@ -1,0 +1,13 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Notebook",
+      "preco": 3500,
+      "estoque": 10
+    }
+  ],
+  "clientes": [],
+  "usuarios": [],
+  "contatos": []
+}
